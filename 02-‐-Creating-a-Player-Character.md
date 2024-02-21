@@ -1,7 +1,7 @@
 TRUE-d6 provides comprehensive rules for character creation. This wiki guide focuses on explaining how to implement these rules within the Foundry Virtual Tabletop (VTT) environment.
 
 > [!TIP]
-> When creating items, particularly if you wish to integrate rolling mechanics, be cautious of errors and typos, as they can render your system unusable. If you encounter issues, especially when not using an official module like the Kogarashi Premium Module, consider temporarily removing skills and equipment to isolate the source of the problem.
+> When creating skills and equipments, particularly if you wish to integrate rolling mechanics to effects, be cautious of errors and typos, as they can render your system unusable. If you encounter issues, especially when not using an official module like the Kogarashi Premium Module, consider temporarily removing skills and equipment to isolate the source of the problem.
 
 ## Basic information
 <img src="/Cussa/fvtt-true-d6/raw/main/assets/examples/example2.png" alt="Example 2" width="410" style="max-width: 100%;">
